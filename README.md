@@ -2,14 +2,16 @@
 
 All merged pull requests across open source projects.
 
-**Total merged: 27**
+**Total merged: 29**
 
 ---
 
-## rust-lang/rust-analyzer (13 merged)
+## rust-lang/rust-analyzer (15 merged)
 
 | PR | Title | Date |
 |----|-------|------|
+| [#22674](https://github.com/rust-lang/rust-analyzer/pull/22674) | fix: panics in `unwrap_return_type`, `remove_underscore`, and `promote_local_to_const` | 2026-06-30 |
+| [#22613](https://github.com/rust-lang/rust-analyzer/pull/22613) | fix: avoid panic in `convert_tuple_struct_to_named_struct` on nested pattern usage | 2026-06-30 |
 | [#22523](https://github.com/rust-lang/rust-analyzer/pull/22523) | fix: `extract_function` misses `&mut` for `container[i].mut_method()` | 2026-06-06 |
 | [#22437](https://github.com/rust-lang/rust-analyzer/pull/22437) | fix: `extract_module` missing import for macro calls | 2026-05-25 |
 | [#22077](https://github.com/rust-lang/rust-analyzer/pull/22077) | fix: avoid panic in replace_if_let_with_match on jump scrutinee | 2026-04-17 |
