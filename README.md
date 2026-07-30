@@ -2,7 +2,7 @@
 
 All merged pull requests across open source projects.
 
-**Total merged: 30**
+**Total merged: 31**
 
 ---
 
@@ -53,10 +53,11 @@ All merged pull requests across open source projects.
 
 ---
 
-## rust-lang/rust (4 merged)
+## rust-lang/rust (5 merged)
 
 | PR | Title | Date |
 |----|-------|------|
+| [#158615](https://github.com/rust-lang/rust/pull/158615) | fix: don't fire `explicit_outlives_requirements` on `?Sized` type params | 2026-07-29 |
 | [#159365](https://github.com/rust-lang/rust/pull/159365) | fix: point at method call chain when a return-position `impl Trait` assoc type diverges | 2026-07-17 |
 | [#158454](https://github.com/rust-lang/rust/pull/158454) | regression test for `Trait<A><B>` in "consider further restricting this bound" suggestion | 2026-06-28 |
 | [#157413](https://github.com/rust-lang/rust/pull/157413) | fix: don't suggest .into_iter() for .cloned()/.copied() on non-reference Option | 2026-06-08 |
