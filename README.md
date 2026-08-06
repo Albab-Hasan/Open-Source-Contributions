@@ -2,7 +2,7 @@
 
 All merged pull requests across open source projects.
 
-**Total merged: 31**
+**Total merged: 34**
 
 ---
 
@@ -53,12 +53,22 @@ All merged pull requests across open source projects.
 
 ---
 
-## rust-lang/rust (5 merged)
+## rust-lang/rust (7 merged)
 
 | PR | Title | Date |
 |----|-------|------|
+| [#160320](https://github.com/rust-lang/rust/pull/160320) | point at trait definition when it is used as a derive macro | 2026-08-04 |
+| [#160246](https://github.com/rust-lang/rust/pull/160246) | dont fire `unused_mut` on `&pin mut self` | 2026-07-31 |
 | [#158615](https://github.com/rust-lang/rust/pull/158615) | fix: don't fire `explicit_outlives_requirements` on `?Sized` type params | 2026-07-29 |
 | [#159365](https://github.com/rust-lang/rust/pull/159365) | fix: point at method call chain when a return-position `impl Trait` assoc type diverges | 2026-07-17 |
 | [#158454](https://github.com/rust-lang/rust/pull/158454) | regression test for `Trait<A><B>` in "consider further restricting this bound" suggestion | 2026-06-28 |
 | [#157413](https://github.com/rust-lang/rust/pull/157413) | fix: don't suggest .into_iter() for .cloned()/.copied() on non-reference Option | 2026-06-08 |
 | [#153469](https://github.com/rust-lang/rust/pull/153469) | docs: clarify path search behavior in std::process::Command::new | 2026-03-06 |
+
+---
+
+## pacifio/atlas (1 merged)
+
+| PR | Title | Date |
+|----|-------|------|
+| [#52](https://github.com/pacifio/atlas/pull/52) | fix: detect credential keys with all caps acronym prefix | 2026-08-01 |
