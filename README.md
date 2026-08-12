@@ -2,7 +2,7 @@
 
 All merged pull requests across open source projects.
 
-**Total merged: 34**
+**Total merged: 35**
 
 ---
 
@@ -53,10 +53,11 @@ All merged pull requests across open source projects.
 
 ---
 
-## rust-lang/rust (7 merged)
+## rust-lang/rust (8 merged)
 
 | PR | Title | Date |
 |----|-------|------|
+| [#159839](https://github.com/rust-lang/rust/pull/159839) | point at closure return expression in non-`FnOnce` E0271 errors | 2026-08-11 |
 | [#160320](https://github.com/rust-lang/rust/pull/160320) | point at trait definition when it is used as a derive macro | 2026-08-04 |
 | [#160246](https://github.com/rust-lang/rust/pull/160246) | dont fire `unused_mut` on `&pin mut self` | 2026-07-31 |
 | [#158615](https://github.com/rust-lang/rust/pull/158615) | fix: don't fire `explicit_outlives_requirements` on `?Sized` type params | 2026-07-29 |
