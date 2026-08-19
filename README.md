@@ -2,7 +2,7 @@
 
 All merged pull requests across open source projects.
 
-**Total merged: 35**
+**Total merged: 37**
 
 ---
 
@@ -53,10 +53,12 @@ All merged pull requests across open source projects.
 
 ---
 
-## rust-lang/rust (8 merged)
+## rust-lang/rust (10 merged)
 
 | PR | Title | Date |
 |----|-------|------|
+| [#160969](https://github.com/rust-lang/rust/pull/160969) | give layout errors from `size_of_val` and `align_of_val` a span | 2026-08-14 |
+| [#159593](https://github.com/rust-lang/rust/pull/159593) | merge ambiguity errors that blame the same inference variable | 2026-08-13 |
 | [#159839](https://github.com/rust-lang/rust/pull/159839) | point at closure return expression in non-`FnOnce` E0271 errors | 2026-08-11 |
 | [#160320](https://github.com/rust-lang/rust/pull/160320) | point at trait definition when it is used as a derive macro | 2026-08-04 |
 | [#160246](https://github.com/rust-lang/rust/pull/160246) | dont fire `unused_mut` on `&pin mut self` | 2026-07-31 |
