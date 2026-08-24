@@ -2,7 +2,7 @@
 
 All merged pull requests across open source projects.
 
-**Total merged: 37**
+**Total merged: 39**
 
 ---
 
@@ -53,10 +53,12 @@ All merged pull requests across open source projects.
 
 ---
 
-## rust-lang/rust (10 merged)
+## rust-lang/rust (12 merged)
 
 | PR | Title | Date |
 |----|-------|------|
+| [#159434](https://github.com/rust-lang/rust/pull/159434) | fix: suggest removing a trailing semicolon when a closure argument fails a trait bound | 2026-08-24 |
+| [#161088](https://github.com/rust-lang/rust/pull/161088) | suppress projection errors already covered by a trait error | 2026-08-19 |
 | [#160969](https://github.com/rust-lang/rust/pull/160969) | give layout errors from `size_of_val` and `align_of_val` a span | 2026-08-14 |
 | [#159593](https://github.com/rust-lang/rust/pull/159593) | merge ambiguity errors that blame the same inference variable | 2026-08-13 |
 | [#159839](https://github.com/rust-lang/rust/pull/159839) | point at closure return expression in non-`FnOnce` E0271 errors | 2026-08-11 |
