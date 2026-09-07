@@ -2,7 +2,7 @@
 
 All merged pull requests across open source projects.
 
-**Total merged: 39**
+**Total merged: 40**
 
 ---
 
@@ -53,10 +53,11 @@ All merged pull requests across open source projects.
 
 ---
 
-## rust-lang/rust (12 merged)
+## rust-lang/rust (13 merged)
 
 | PR | Title | Date |
 |----|-------|------|
+| [#161579](https://github.com/rust-lang/rust/pull/161579) | suggest calling a fn item used as the iterator of a `for` loop | 2026-09-03 |
 | [#159434](https://github.com/rust-lang/rust/pull/159434) | fix: suggest removing a trailing semicolon when a closure argument fails a trait bound | 2026-08-24 |
 | [#161088](https://github.com/rust-lang/rust/pull/161088) | suppress projection errors already covered by a trait error | 2026-08-19 |
 | [#160969](https://github.com/rust-lang/rust/pull/160969) | give layout errors from `size_of_val` and `align_of_val` a span | 2026-08-14 |
