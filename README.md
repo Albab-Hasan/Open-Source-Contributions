@@ -2,7 +2,7 @@
 
 All merged pull requests across open source projects.
 
-**Total merged: 40**
+**Total merged: 43**
 
 ---
 
@@ -53,10 +53,13 @@ All merged pull requests across open source projects.
 
 ---
 
-## rust-lang/rust (13 merged)
+## rust-lang/rust (16 merged)
 
 | PR | Title | Date |
 |----|-------|------|
+| [#163070](https://github.com/rust-lang/rust/pull/163070) | label the path segment that is not an associated item of the trait | 2026-09-21 |
+| [#162638](https://github.com/rust-lang/rust/pull/162638) | dont suggest changing the mutability of a borrow that comes from a macro | 2026-09-15 |
+| [#162172](https://github.com/rust-lang/rust/pull/162172) | mention the opaque when its hidden type cannot be inferred | 2026-09-11 |
 | [#161579](https://github.com/rust-lang/rust/pull/161579) | suggest calling a fn item used as the iterator of a `for` loop | 2026-09-03 |
 | [#159434](https://github.com/rust-lang/rust/pull/159434) | fix: suggest removing a trailing semicolon when a closure argument fails a trait bound | 2026-08-24 |
 | [#161088](https://github.com/rust-lang/rust/pull/161088) | suppress projection errors already covered by a trait error | 2026-08-19 |
