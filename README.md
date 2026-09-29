@@ -2,7 +2,7 @@
 
 All merged pull requests across open source projects.
 
-**Total merged: 43**
+**Total merged: 45**
 
 ---
 
@@ -53,10 +53,12 @@ All merged pull requests across open source projects.
 
 ---
 
-## rust-lang/rust (16 merged)
+## rust-lang/rust (18 merged)
 
 | PR | Title | Date |
 |----|-------|------|
+| [#161728](https://github.com/rust-lang/rust/pull/161728) | dont lint unused parens on a pattern that came from a macro argument | 2026-09-26 |
+| [#163106](https://github.com/rust-lang/rust/pull/163106) | emit the constant pattern note for raw identifier bindings | 2026-09-22 |
 | [#163070](https://github.com/rust-lang/rust/pull/163070) | label the path segment that is not an associated item of the trait | 2026-09-21 |
 | [#162638](https://github.com/rust-lang/rust/pull/162638) | dont suggest changing the mutability of a borrow that comes from a macro | 2026-09-15 |
 | [#162172](https://github.com/rust-lang/rust/pull/162172) | mention the opaque when its hidden type cannot be inferred | 2026-09-11 |
