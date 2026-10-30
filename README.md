@@ -2,7 +2,7 @@
 
 All merged pull requests across open source projects.
 
-**Total merged: 45**
+**Total merged: 49**
 
 ---
 
@@ -53,10 +53,14 @@ All merged pull requests across open source projects.
 
 ---
 
-## rust-lang/rust (18 merged)
+## rust-lang/rust (22 merged)
 
 | PR | Title | Date |
 |----|-------|------|
+| [#163684](https://github.com/rust-lang/rust/pull/163684) | suggest named lifetimes instead of `'_` in `use<...>` for E0700 | 2026-10-23 |
+| [#164309](https://github.com/rust-lang/rust/pull/164309) | point at the opaque when its hidden type cannot be inferred | 2026-10-14 |
+| [#163581](https://github.com/rust-lang/rust/pull/163581) | do not suggest precise capturing when the opaque span is in a macro expansion | 2026-10-02 |
+| [#163471](https://github.com/rust-lang/rust/pull/163471) | do not suggest capturing `'_` twice in `use<...>` for E0700 | 2026-09-29 |
 | [#161728](https://github.com/rust-lang/rust/pull/161728) | dont lint unused parens on a pattern that came from a macro argument | 2026-09-26 |
 | [#163106](https://github.com/rust-lang/rust/pull/163106) | emit the constant pattern note for raw identifier bindings | 2026-09-22 |
 | [#163070](https://github.com/rust-lang/rust/pull/163070) | label the path segment that is not an associated item of the trait | 2026-09-21 |
