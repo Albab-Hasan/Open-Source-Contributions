@@ -2,14 +2,15 @@
 
 All merged pull requests across open source projects.
 
-**Total merged: 49**
+**Total merged: 59**
 
 ---
 
-## rust-lang/rust-analyzer (15 merged)
+## rust-lang/rust-analyzer (16 merged)
 
 | PR | Title | Date |
 |----|-------|------|
+| [#22586](https://github.com/rust-lang/rust-analyzer/pull/22586) | fix: avoid panic in struct/tuple assists when macro expands usage twice | 2026-12-05 |
 | [#22674](https://github.com/rust-lang/rust-analyzer/pull/22674) | fix: panics in `unwrap_return_type`, `remove_underscore`, and `promote_local_to_const` | 2026-06-30 |
 | [#22613](https://github.com/rust-lang/rust-analyzer/pull/22613) | fix: avoid panic in `convert_tuple_struct_to_named_struct` on nested pattern usage | 2026-06-30 |
 | [#22523](https://github.com/rust-lang/rust-analyzer/pull/22523) | fix: `extract_function` misses `&mut` for `container[i].mut_method()` | 2026-06-06 |
@@ -53,10 +54,19 @@ All merged pull requests across open source projects.
 
 ---
 
-## rust-lang/rust (22 merged)
+## rust-lang/rust (31 merged)
 
 | PR | Title | Date |
 |----|-------|------|
+| [#166784](https://github.com/rust-lang/rust/pull/166784) | add a `no-preset-lint-levels` compiletest directive | 2026-12-05 |
+| [#166682](https://github.com/rust-lang/rust/pull/166682) | do not lint `non_camel_case_types`, `unused_parens`, `unused_braces` and `unused_qualifications` on items from external macros | 2026-12-01 |
+| [#166634](https://github.com/rust-lang/rust/pull/166634) | do not lint `drop_bounds`, `dyn_drop`, `trivial_bounds` and const param names on items from external macros | 2026-11-27 |
+| [#162575](https://github.com/rust-lang/rust/pull/162575) | keep the `use<..>` bound in the `refining_impl_trait` suggestion | 2026-11-18 |
+| [#165818](https://github.com/rust-lang/rust/pull/165818) | do not lint `redundant_lifetimes` on items from external macros | 2026-11-12 |
+| [#165482](https://github.com/rust-lang/rust/pull/165482) | apply `-Zcrate-attr` attributes before the crate attributes | 2026-11-07 |
+| [#165194](https://github.com/rust-lang/rust/pull/165194) | name elided lifetimes in `use<...>` suggestion when `impl Trait` params are present | 2026-11-07 |
+| [#164678](https://github.com/rust-lang/rust/pull/164678) | add next-solver regression test for recursive opaque ICE under validate-mir | 2026-11-05 |
+| [#164623](https://github.com/rust-lang/rust/pull/164623) | add next-solver regression tests for two fixed ices | 2026-11-05 |
 | [#163684](https://github.com/rust-lang/rust/pull/163684) | suggest named lifetimes instead of `'_` in `use<...>` for E0700 | 2026-10-23 |
 | [#164309](https://github.com/rust-lang/rust/pull/164309) | point at the opaque when its hidden type cannot be inferred | 2026-10-14 |
 | [#163581](https://github.com/rust-lang/rust/pull/163581) | do not suggest precise capturing when the opaque span is in a macro expansion | 2026-10-02 |
